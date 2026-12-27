@@ -1,0 +1,22 @@
+{
+  "itemGroup.parallel": "The Parallel",
+  "gamerule.parallelSpawning": "Появление сущностей The Parallel",
+  "message.parallel.influence": "Твоя боль не кончится. Наше веселье тоже.",
+  "message.parallel.culler.hello": "<Жнец> Почему ты такой грустный? Жизнь прекрасна!",
+  "message.parallel.culler.gift": "<Жнец> Позаботься о себе. Покажи мне, что тебе лучше.",
+  "message.parallel.culler.good": "<Жнец> Вот видишь. Всё прекрасно.",
+  "message.parallel.culler.angry": "<Жнец> Ты не ценишь этот мир.",
+  "message.parallel.virus": "[ВИРУС] %s | X %s Y %s Z %s | в руке: %s",
+  "entity.parallel.stalker": "Сталкер",
+  "item.parallel.stalker_spawn_egg": "Яйцо призыва: Сталкер",
+  "entity.parallel.quadrupedal_stalker": "Четвероногий сталкер",
+  "item.parallel.quadrupedal_stalker_spawn_egg": "Яйцо призыва: Четвероногий сталкер",
+  "entity.parallel.tormentor": "Мучитель",
+  "item.parallel.tormentor_spawn_egg": "Яйцо призыва: Мучитель",
+  "entity.parallel.entity_of_influence": "Сущность влияния",
+  "item.parallel.entity_of_influence_spawn_egg": "Яйцо призыва: Сущность влияния",
+  "entity.parallel.despair_culler": "Жнец отчаяния",
+  "item.parallel.despair_culler_spawn_egg": "Яйцо призыва: Жнец отчаяния",
+  "entity.parallel.anguish": "Мука",
+  "item.parallel.anguish_spawn_egg": "Яйцо призыва: Мука"
+}

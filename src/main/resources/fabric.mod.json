@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "parallel",
+  "version": "${version}",
+  "name": "The Parallel (fan mod)",
+  "description": "Сущности из аналогового хоррора The Parallel",
+  "authors": [
+    "fan"
+  ],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.fan.parallel.ParallelMod"
+    ],
+    "client": [
+      "com.fan.parallel.client.ParallelClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "icon": "assets/parallel/icon.png"
+}

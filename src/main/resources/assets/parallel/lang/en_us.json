@@ -1,0 +1,22 @@
+{
+  "itemGroup.parallel": "The Parallel",
+  "gamerule.parallelSpawning": "Spawn The Parallel entities",
+  "message.parallel.influence": "Your pain will not end. Neither will our fun.",
+  "message.parallel.culler.hello": "<Culler> Why so sad? Life is wonderful!",
+  "message.parallel.culler.gift": "<Culler> Take care of yourself. Show me you feel better.",
+  "message.parallel.culler.good": "<Culler> See? Everything is wonderful.",
+  "message.parallel.culler.angry": "<Culler> You do not appreciate this world.",
+  "message.parallel.virus": "[VIRUS] %s | X %s Y %s Z %s | holding: %s",
+  "entity.parallel.stalker": "Stalker",
+  "item.parallel.stalker_spawn_egg": "Spawn Egg: Stalker",
+  "entity.parallel.quadrupedal_stalker": "Quadrupedal Stalker",
+  "item.parallel.quadrupedal_stalker_spawn_egg": "Spawn Egg: Quadrupedal Stalker",
+  "entity.parallel.tormentor": "Tormentor",
+  "item.parallel.tormentor_spawn_egg": "Spawn Egg: Tormentor",
+  "entity.parallel.entity_of_influence": "Entity of Influence",
+  "item.parallel.entity_of_influence_spawn_egg": "Spawn Egg: Entity of Influence",
+  "entity.parallel.despair_culler": "Despair Culler",
+  "item.parallel.despair_culler_spawn_egg": "Spawn Egg: Despair Culler",
+  "entity.parallel.anguish": "Anguish",
+  "item.parallel.anguish_spawn_egg": "Spawn Egg: Anguish"
+}
